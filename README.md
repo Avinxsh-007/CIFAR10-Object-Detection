@@ -40,4 +40,4 @@ Airplane, Automobile, Bird, Cat, Deer, Dog, Frog, Horse, Ship and Truck.
 - Test on more challenging images.
 
 ## Author
-Avinash Bandaru
+Bandaru Gnana Surya Avinash
